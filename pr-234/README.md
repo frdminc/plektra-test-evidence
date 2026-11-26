@@ -7,6 +7,12 @@
 - Date: 2026-11-26
 - Verdict: **PASS (3/3)**
 
+## Watch Online (Unlisted YouTube, with Chapters)
+
+[![Plektra PR #234 — Titan 2 Elite QA (atomic settings baseline)](https://img.youtube.com/vi/MgZV6y31YWo/hqdefault.jpg)](https://youtu.be/MgZV6y31YWo)
+
+- Watch: https://youtu.be/MgZV6y31YWo
+
 ## Recordings (GitHub Release `pr-234-2026-11-26`)
 
 - [pr234_batch1_baseline-final.mp4](https://github.com/frdminc/plektra-test-evidence/releases/download/pr-234-2026-11-26/pr234_batch1_baseline-final.mp4) — passing-clips final cut (4.9 MB)

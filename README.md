@@ -5,8 +5,8 @@ Device QA evidence, sanitized logs, screenshots, and video recordings produced w
 ## Layout
 
 - `pr-<N>/` or `issue-<N>/`: Markdown QA report (`README.md`), sanitized logs, PNG screenshots/thumbnails, and `*.chapters.txt` files.
-- **Videos (`.mp4`) are hosted as GitHub Release assets**, never committed to Git history (`.gitignore` excludes `*.mp4`, `*.mov`, `*.mkv`).
-- Use `scripts/publish-video.sh <tag> <title> <file1> [file2 ...]` to upload one or more recordings via `gh release` and print direct asset URLs.
+- **Videos (`.mp4`) are archived as GitHub Release assets** (never committed to Git history; `.gitignore` excludes `*.mp4`, `*.mov`, `*.mkv`) **and streamed inline via unlisted YouTube uploads** (with `handqa` `.chapters.txt` timelines).
+- Use `scripts/publish-video.sh <tag> <title> <file1> [file2 ...]` to upload recordings to GitHub Releases, and `scripts/upload-youtube.py --file <mp4> --title <title> --chapters-file <chapters.txt> --privacy unlisted` (dedicated minimal-scope `youtube.upload` token) for inline streaming.
 
 ## Publishing Checklist
 
@@ -18,5 +18,5 @@ Device QA evidence, sanitized logs, screenshots, and video recordings produced w
 
 | Target | Head / Build | Verdict | Evidence |
 |---|---|---|---|
-| [PR #231](https://github.com/pkb-rocks/plektra/pull/231) | Candidate build (2026-11-26) | PASS (6/6; T5 auto-space OFF video) | [pr-231](pr-231/README.md) · [Release](https://github.com/frdminc/plektra-test-evidence/releases/tag/pr-231-2026-11-26) |
-| [PR #234](https://github.com/pkb-rocks/plektra/pull/234) | `f2a747b2` | PASS (3/3 + atomic JSON check) | [pr-234](pr-234/README.md) · [Release](https://github.com/frdminc/plektra-test-evidence/releases/tag/pr-234-2026-11-26) |
+| [PR #231](https://github.com/pkb-rocks/plektra/pull/231) | Candidate build (2026-11-26) | PASS (6/6; T5 auto-space OFF video) | [pr-231](pr-231/README.md) · [YouTube](https://youtu.be/LfRqcRkJ9Us) · [Release](https://github.com/frdminc/plektra-test-evidence/releases/tag/pr-231-2026-11-26) |
+| [PR #234](https://github.com/pkb-rocks/plektra/pull/234) | `f2a747b2` | PASS (3/3 + atomic JSON check) | [pr-234](pr-234/README.md) · [YouTube](https://youtu.be/MgZV6y31YWo) · [Release](https://github.com/frdminc/plektra-test-evidence/releases/tag/pr-234-2026-11-26) |

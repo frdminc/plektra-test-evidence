@@ -6,6 +6,12 @@
 - Date: 2026-11-26
 - Verdict: **PASS (6/6 candidate checks; auto-space OFF trial recorded below)**
 
+## Watch Online (Unlisted YouTube, with Chapters)
+
+[![Plektra PR #231 — Titan 2 Elite QA (double-space auto-space OFF)](https://img.youtube.com/vi/LfRqcRkJ9Us/hqdefault.jpg)](https://youtu.be/LfRqcRkJ9Us)
+
+- Watch: https://youtu.be/LfRqcRkJ9Us
+
 ## Recordings (GitHub Release `pr-231-2026-11-26`)
 
 - [double_space_p2-final.mp4](https://github.com/frdminc/plektra-test-evidence/releases/download/pr-231-2026-11-26/double_space_p2-final.mp4) — passing-clips final cut (1.4 MB)
