@@ -1,0 +1,6 @@
+# Host videos as GitHub Release assets, never in Git history
+*.mp4
+*.mov
+*.mkv
+*.webm
+.DS_Store
