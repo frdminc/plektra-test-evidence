@@ -1,0 +1,10 @@
+0:00 1. pr239_punct_space: PR #239 number decimal: Type 3.14, then your Space, then ok. Tap Done. Keycaps: tap Space.
+0:27 2. pr239_punct_space: PR #239 normal prose: Type hi.ok (no manual your Space after the period; verify auto spacing inserts one). Tap Done. Keycaps: tap Space.
+0:44 3. pr239_punct_space: PR #239 email field: Type a.b@c.com (no automatic gap after periods). Tap Done.
+1:09 4. pr239_punct_space: PR #239 URL field: Type pkb.rocks/a (no automatic gap after period). Tap Done.
+1:34 5. pr238_240_undo_and_reapply: PR #240 + #238 undo & re-apply: Type teh your Space (corrects to the), tap your Backspace once (restores teh and gap), then type teh your Space ok (corrects again). Tap Done. Keycaps: tap Space; then tap ⌫; then tap Space.
+1:53 5. pr238_240_undo_and_reapply: PR #240 + #238 undo & re-apply: Type teh your Space (corrects to the), tap your Backspace once (restores teh and gap), then type teh your Space ok (corrects again). Tap Done. Keycaps: tap Space; then tap ⌫; then tap Space.
+2:20 6. pr238_240_undo_and_reapply: PR #240 punctuation undo: Type teh. (corrects to the.), then tap your Backspace once (restores teh. with period kept). Tap Done. Keycaps: tap ⌫.
+2:34 7. pr243_smart_modifiers: PR #243 smart modifier off after opener: Double-tap your Alt to lock it, type (, then immediately type hi (modifier should switch off automatically). Tap Done. Keycaps: tap Alt.
+3:04 8. pr243_smart_modifiers: PR #243 smart modifier off after shortcut: Tap your Ctrl once to latch it, tap c, then type x (modifier should switch off after the shortcut). Tap Done. Keycaps: tap Fn.
+3:39 8. pr243_smart_modifiers: PR #243 smart modifier off after shortcut: Tap your Ctrl once to latch it, tap c, then type x (modifier should switch off after the shortcut). Tap Done. Keycaps: tap Fn.

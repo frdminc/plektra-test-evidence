@@ -1,0 +1,2 @@
+0:00 1. pr241_suggestions_only: PR #241 (#185) suggestions without autocorrect: Type john your Space bc your Space teh (verify suggestions appear on the bar, and no words are auto-replaced or auto-capitalized). Tap Done. Keycaps: tap Space; then tap Space.
+0:31 2. pr242_explicit_editor_action: PR #242 (#184) explicit editor action on Search field: Type query then press your Enter (should dispatch IME_ACTION_SEARCH instead of inserting a newline). Tap Done. Keycaps: tap ⏎.
