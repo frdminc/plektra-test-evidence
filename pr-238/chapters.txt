@@ -1,0 +1,3 @@
+0:00 1. pr238_reapply_after_undo: PR #238 re-apply after undo: Type teh then your Space. your Backspace once only. Then spell t e h again (not t h e), your Space, ok. Tap Done. Keycaps: tap Space; then tap ⌫; then tap Space.
+0:28 2. pr243_smart_ctrl_single_tap: PR #243 smart shortcut: your Ctrl one time only (single press to latch). Then c, then x. Tap Done. Keycaps: tap Fn.
+0:42 3. pr242_search_editor_action: PR #242 search editor action: Type q. your Enter once. Then type ok (no newline). Tap Done. Keycaps: tap ⏎.
