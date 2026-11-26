@@ -18,4 +18,5 @@ Device QA evidence, sanitized logs, screenshots, and video recordings produced w
 
 | Target | Head / Build | Verdict | Evidence |
 |---|---|---|---|
-| *(pending first upload)* | | | |
+| [PR #231](https://github.com/pkb-rocks/plektra/pull/231) | Candidate build (2026-11-26) | PASS (6/6; T5 auto-space OFF video) | [pr-231](pr-231/README.md) · [Release](https://github.com/frdminc/plektra-test-evidence/releases/tag/pr-231-2026-11-26) |
+| [PR #234](https://github.com/pkb-rocks/plektra/pull/234) | `f2a747b2` | PASS (3/3 + atomic JSON check) | [pr-234](pr-234/README.md) · [Release](https://github.com/frdminc/plektra-test-evidence/releases/tag/pr-234-2026-11-26) |

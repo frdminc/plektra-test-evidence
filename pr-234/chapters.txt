@@ -1,0 +1,3 @@
+0:00 1. pr234_baseline: Type atomic check and tap Done.
+0:17 2. pr234_baseline: Type hello, then press your Ctrl + A and your Ctrl + C, then tap Done. Keycaps: hold Fn, tap A; then hold Fn, tap C.
+0:44 3. pr234_baseline: Check that the Plektra bar appears normally, then type bar seen and tap Done.
