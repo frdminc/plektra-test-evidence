@@ -1,0 +1,1 @@
+0:00 1. pr258_multitap_bench: PR 258 (240ms multi-tap on German Multi-tap QWERTZ): Tap A twice quickly for umlaut A, pause about a third of a second, then tap A once more for a plain A to get äa, then tap Done.
