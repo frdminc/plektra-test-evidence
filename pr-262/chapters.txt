@@ -1,0 +1,6 @@
+0:00 1. issue154_enable_caption_bar: Turn OFF Hide navigation bar below Plektra (highlighted), and verify Bottom Strip LEDs is ON (in Keyboard bar settings). Tap Done when set.
+1:35 2. issue154_verify_bottom_leds_above_caption: Look at the bottom of the screen: Android's navigation caption bar should be visible at the very bottom, and Plektra's bottom modifier LEDs should be visible directly above it. Tap your Shift once to watch the blue LED light up, then type Ok and tap Done. Use Note if anything looks clipped or hidden. Keycaps: tap left ⇧ (in the bottom left corner of the keyboard).
+2:00 3. issue228_enable_hardware_only: Turn ON Hardware keyboard only (highlighted under Visibility in Keyboard bar settings). Tap Done when enabled.
+2:19 4. issue228_verify_space_and_hidden_ui: Confirm zero Plektra on-screen bar or caption UI is visible. Type hello, press your Space, then type world (checking that it stays in the app instead of exiting to the launcher). Tap Done. Keycaps: tap Space.
+2:36 5. issue228_verify_space_and_hidden_ui: Confirm hardware symbol input still works with zero picker shown: press your Sym then h to produce a colon, then type ok and tap Done. Keycaps: tap Sym.
+2:50 6. restore_qa_toggles: Turn OFF Hardware keyboard only and turn ON Hide navigation bar below Plektra (both on this Keyboard bar screen). Tap Done to finish.
