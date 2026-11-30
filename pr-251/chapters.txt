@@ -1,0 +1,4 @@
+0:00 PR #233: Clipped text word navigation and selection (Ctrl+N, Ctrl+U)
+0:34 PR #216: Enable and verify animated swiped suggestions
+1:38 PR #251: Emoji search grid preserves scroll position after pick
+2:17 PR #254: Password field emoji picker does not add to Recents
