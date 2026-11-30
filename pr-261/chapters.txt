@@ -1,0 +1,1 @@
+0:00 1. issue154_caption_bar_visible: Android's bottom navigation caption bar is now enabled. Confirm Plektra's bottom modifier LEDs are visible directly above it: tap your Shift once to watch the blue LED light up, then type Ok and tap Done. Use Note if anything looks clipped or hidden. Keycaps: tap left ⇧ (in the bottom left corner of the keyboard).
