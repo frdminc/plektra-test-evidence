@@ -1,0 +1,2 @@
+0:00 PR #267 — Enable 'Swap right Shift and Enter' in Built-in Keyboards
+0:14 PR #267 — Verify swapped key display in MainActivity key tester

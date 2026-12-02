@@ -1,0 +1,2 @@
+0:00 PR #266 (via Run A 0:35) — Default Enter newline behavior
+2:01 PR #266 (via Run B 2:01) — Reset all settings dialog (Skip backup + typed reset confirmation)

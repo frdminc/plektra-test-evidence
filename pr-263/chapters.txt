@@ -1,0 +1,2 @@
+0:00 PR #263 — Box 1 Body + PLAIN_ENTER (scanCode 28, focus stays in Body)
+0:18 PR #263 — Box 4 Email single-step advance to Password
